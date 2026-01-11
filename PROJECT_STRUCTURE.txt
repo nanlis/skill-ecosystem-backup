@@ -1,0 +1,84 @@
+skill-ecosystem-backup/
+│
+├── README.md                          # 项目总览和快速开始
+├── ARCHITECTURE.md                    # 完整架构设计文档
+├── SKILL_CATALOG.md                   # 所有技能的详细目录
+├── WORKFLOWS.md                       # 协作工作流详解
+├── LICENSE                            # 许可证文件
+│
+├── skills/                            # 所有技能模块
+│   ├── art-master/
+│   │   └── skill.md                   # 艺术风格主控
+│   ├── design-master/
+│   │   └── skill.md                   # 设计主控
+│   │   └── modules/
+│   │       ├── core/
+│   │       │   └── builder.md         # 设计构建器
+│   │       └── layouts/
+│   │           └── grid_collage.md    # 网格布局
+│   ├── domain-classifier/
+│   │   └── skill.md                   # 领域分类器
+│   ├── intelligent-prompt-generator/
+│   │   ├── SKILL.md                   # 智能提示词生成器
+│   │   └── README.md
+│   ├── learner.md                     # 基础学习器
+│   ├── product-master/
+│   │   └── skill.md                   # 产品主控
+│   │   └── modules/
+│   │       ├── core/
+│   │       │   └── builder.md         # 产品构建器
+│   │       └── layouts/
+│   │           └── grid_collage.md    # 产品展示布局
+│   ├── prompt-analyzer/
+│   │   └── SKILL.md                   # 提示词分析器
+│   ├── prompt-extractor/
+│   │   ├── skill.md                   # 提示词提取器
+│   │   ├── README.md
+│   │   ├── QUICKSTART.md
+│   │   ├── MODULE_REFERENCE.md
+│   │   ├── PASTE_MODE_GUIDE.md
+│   │   ├── example_prompts.txt
+│   │   ├── preprocessor.py
+│   │   ├── test_extractor.sh
+│   │   └── test_output.json
+│   ├── prompt-generator/
+│   │   └── skill.md                   # 提示词生成器
+│   ├── prompt-master/
+│   │   └── skill.md                   # 提示词主控
+│   │   └── modules/
+│   │       └── core/
+│   │           ├── analyzer.md        # 分析模块
+│   │           ├── builder.md         # 组装模块
+│   │           ├── extractor.md       # 提取模块
+│   │           ├── learner.md         # 学习模块
+│   │           ├── optimizer.md       # 优化模块
+│   │           └── recommender.md     # 推荐模块
+│   ├── prompt-xray/
+│   │   ├── skill.md                   # 提示词X光透视
+│   │   ├── README.md
+│   │   └── xray_helper.py
+│   └── universal-learner/
+│       ├── SKILL.md                   # 通用学习器
+│       └── modules/
+│           ├── domain_classifier.md
+│           ├── element_extractor.md
+│           ├── library_updater.md
+│           └── tagger.md
+│
+├── architecture/                      # 架构设计文档
+│   ├── project-manager.md             # 项目管理器设计
+│   ├── quality-assurance.md           # 质量控制系统
+│   └── skill-collaboration.md         # 协作机制
+│
+├── examples/                          # 使用示例
+│   ├── quick-start.md                 # 快速开始指南
+│   ├── complex-project-example.md     # 复杂项目案例
+│   └── workflow-examples.md           # 工作流示例
+│
+├── docs/                              # 技术文档
+│   ├── skill-writing-guide.md         # 技能编写指南
+│   ├── api-reference.md               # API参考
+│   ├── best-practices.md              # 最佳实践
+│   └── troubleshooting.md             # 故障排除
+│
+└── PROJECT_STRUCTURE.txt              # 本文件
